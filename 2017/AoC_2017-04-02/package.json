@@ -1,0 +1,19 @@
+{
+  "name": "aoc_2017-04-02",
+  "version": "1.0.0",
+  "description": "Advent of Code 2017. Day four. Task two",
+  "main": "pass.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jonpetermatt/AoC_2017-04-02.git"
+  },
+  "author": "Jonathan Matthews",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/jonpetermatt/AoC_2017-04-02/issues"
+  },
+  "homepage": "https://github.com/jonpetermatt/AoC_2017-04-02#readme"
+}

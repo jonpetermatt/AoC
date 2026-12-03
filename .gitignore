@@ -1,0 +1,44 @@
+# Allowlist: ignore everything, then allow only source and project files.
+# Puzzle inputs are deliberately left out (Advent of Code asks people not to
+# publish them), as are compiled binaries and large generated test data.
+*
+!*/
+!.gitignore
+!README.md
+!LICENSE
+
+# Source
+!*.c
+!*.h
+!*.cpp
+!*.hpp
+!*.cs
+!*.go
+!*.hs
+!*.java
+!*.js
+!*.lua
+!*.py
+
+# Project / build definitions
+!*.csproj
+!*.sln
+!package.json
+!package-lock.json
+!.eslintrc.json
+!.eslintrc.js
+!CMakeLists.txt
+!*.gradle
+!gradlew
+!gradlew.bat
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Never commit build output, dependencies or editor files, even if they match above
+bin/
+obj/
+build/
+CMakeFiles/
+node_modules/
+.gradle/
+.ycm_extra_conf.py
